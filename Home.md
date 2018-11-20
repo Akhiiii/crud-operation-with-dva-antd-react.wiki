@@ -1,1 +1,1 @@
-![demo](/home/sbv/Pictures/Screenshot from 2018-11-20 17-30-16.png)
+![](/home/sbv/Pictures/Screenshot from 2018-11-20 17-30-16.png)
